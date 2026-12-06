@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ksa-tax"
+version = "0.1.0"
+description = "Saudi VAT, zakat and ZATCA e-invoice QR helpers"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abdullah Hamad Almousa" }]
+requires-python = ">=3.8"
+keywords = ["saudi", "vat", "zakat", "zatca", "e-invoice", "fatoora", "ksa", "tax"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Natural Language :: Arabic",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["ksa_tax"]
