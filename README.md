@@ -19,6 +19,19 @@ Every Saudi store, POS, accounting tool and invoicing app has to compute 15% VAT
 pip install git+https://github.com/itsbd6/ksa-tax
 ```
 
+## Command line / سطر الأوامر
+
+```sh
+ksa-tax vat 100
+ksa-tax extract 115
+# Both print: Net: 100.00  VAT: 15.00  Gross: 115.00
+
+ksa-tax qr "Example Store" 300000000000003 2026-01-01T12:00:00Z 115 15
+```
+
+`qr` takes the seller name, VAT number, ISO 8601 timestamp, total including VAT
+and VAT amount. It prints the Base64 payload so you can pipe it to a QR encoder.
+
 ## VAT / ضريبة القيمة المضافة
 
 ```python
@@ -79,7 +92,7 @@ Zakat results are estimates for planning and education. Official returns follow 
 
 ## Roadmap
 
-- [ ] Command-line tool (`ksa-tax vat 100`)
+- [x] Command-line tool (`ksa-tax vat 100`)
 - [ ] Withholding tax rates
 - [ ] Real estate transaction tax (5%)
 - [ ] JavaScript/TypeScript port for npm
